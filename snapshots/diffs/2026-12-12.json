@@ -1,0 +1,1436 @@
+{
+ "date": "2026-12-12",
+ "previous_date": "2026-12-11",
+ "counts": {
+  "added": 79,
+  "removed": 93,
+  "rating_changed": 5
+ },
+ "added": [
+  {
+   "key": "ACUMA SOLUTIONS LIMITED|STOCKPORT|Global Business Mobility: Senior or Specialist Worker",
+   "name": "Acuma Solutions Limited",
+   "town": "Stockport",
+   "county": "",
+   "route": "Global Business Mobility: Senior or Specialist Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "ACUMA SOLUTIONS LIMITED|STOCKPORT|Skilled Worker",
+   "name": "Acuma Solutions Limited",
+   "town": "Stockport",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "ADMIN BY REQUEST EMEA LTD|WOKING|Skilled Worker",
+   "name": "Admin By Request EMEA Ltd",
+   "town": "Woking",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "AL-MAKKAH EXPORTS UK LIMITED|LONDON|Global Business Mobility: UK Expansion Worker",
+   "name": "AL-MAKKAH EXPORTS UK LIMITED",
+   "town": "LONDON",
+   "county": "",
+   "route": "Global Business Mobility: UK Expansion Worker",
+   "rating": "Worker (UK Expansion Worker: Provisional )"
+  },
+  {
+   "key": "ALCEMI SERVICES LIMITED|LONDON|Skilled Worker",
+   "name": "Alcemi Services Limited",
+   "town": "London",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "ALCHEMY BRANDS LTD T/A BARNIES FOODS|NORFOLK|Skilled Worker",
+   "name": "ALCHEMY BRANDS LTD T/A BARNIES FOODS",
+   "town": "Norfolk",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "ALVAR FINANCIAL SERVICES LIMITED|LONDON|Skilled Worker",
+   "name": "Alvar Financial Services Limited",
+   "town": "London",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "ANTOLINI STONE GALLERY LIMITED|LONDON|Skilled Worker",
+   "name": "Antolini Stone Gallery Limited",
+   "town": "London",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "ARK ACCOUNTANTS AND AUDITORS LIMITED|BOLTON|Skilled Worker",
+   "name": "Ark Accountants and Auditors Limited",
+   "town": "Bolton",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "AVALON ASSETS MANAGEMENT LIMITED|LONDON|Skilled Worker",
+   "name": "AVALON ASSETS MANAGEMENT LIMITED",
+   "town": "London",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "BEHAVIOUR CONSULTING LIMITED|OXFORDSHIRE|Skilled Worker",
+   "name": "Behaviour Consulting Limited",
+   "town": "Oxfordshire",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "BIDDICK BREAKING AND PRE TRAINING LTD|YEOVIL|Skilled Worker",
+   "name": "Biddick Breaking and Pre Training Ltd",
+   "town": "Yeovil",
+   "county": "Somerset",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "BLYNK MAINTENANCE LIMITED|LONDON|Skilled Worker",
+   "name": "Blynk Maintenance Limited",
+   "town": "London",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "BRIGHTSIDE 21 LIMITED T/A UNICO|NEWMARKET|Skilled Worker",
+   "name": "Brightside 21 Limited T/A Unico",
+   "town": "Newmarket",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "C & A COATES|BURTON-ON-TRENT|Skilled Worker",
+   "name": "C & A Coates",
+   "town": "Burton-on-Trent",
+   "county": "Staffordshire",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "CONSTELLATION MANAGEMENT LTD|LONDON|Skilled Worker",
+   "name": "Constellation Management Ltd",
+   "town": "London",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "COOPER ENERGY ENGINEERING LIMITED|PETERBOROUGH|Skilled Worker",
+   "name": "Cooper Energy Engineering Limited",
+   "town": "Peterborough",
+   "county": "Northamptonshire",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "CROWN FOODS (BRADFORD) LTD|BRADFORD|Skilled Worker",
+   "name": "Crown Foods (Bradford) LTD",
+   "town": "Bradford",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "DARWEN HEALTHLINK|DARWEN|Skilled Worker",
+   "name": "Darwen Healthlink",
+   "town": "Darwen",
+   "county": "Lancashire",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "DRAGON INFORMATION SYSTEMS LIMITED|BUCKINGHAMSHIRE|Skilled Worker",
+   "name": "Dragon Information Systems Limited",
+   "town": "Buckinghamshire",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "DREAM CARE NORWICH LTD|TAVERHAM|Skilled Worker",
+   "name": "Dream Care Norwich Ltd",
+   "town": "Taverham",
+   "county": "Norfolk",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "DURBAN SUPER TRANSPORT LIMITED|WHOTTON|Skilled Worker",
+   "name": "Durban Super Transport Limited",
+   "town": "Whotton",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "ELIZABETH SCARLETT LTD|BROOKMANS PARK, HATFIELD|Skilled Worker",
+   "name": "Elizabeth Scarlett Ltd",
+   "town": "Brookmans Park, Hatfield",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "FGHOMECARE LIMITED|CARNFORTH|Skilled Worker",
+   "name": "FGHOMECARE Limited",
+   "town": "Carnforth",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "FINEST SMILE LTD|BOURNEMOUTH|Skilled Worker",
+   "name": "Finest Smile LTD",
+   "town": "Bournemouth",
+   "county": "Dorset",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "FOOD STRATEGY ASSOCIATES EUROPE LLP|LONDON|Skilled Worker",
+   "name": "Food Strategy Associates Europe LLP",
+   "town": "London",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "GARDEN360 LANDSCAPING LTD|WILMSLOW|Skilled Worker",
+   "name": "Garden360 Landscaping Ltd",
+   "town": "Wilmslow",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "GOLDSTAR CARE SERVICES LIMITED|ILFORD|Skilled Worker",
+   "name": "Goldstar Care Services Limited",
+   "town": "Ilford",
+   "county": "Essex",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "HOBSON'S FISH AND CHIPS LTD|LONDON|Skilled Worker",
+   "name": "Hobson's Fish and Chips Ltd",
+   "town": "London",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "INCTURE TECHNOLOGY LIMITED|LONDON|Global Business Mobility: Senior or Specialist Worker",
+   "name": "INCTURE TECHNOLOGY LIMITED",
+   "town": "London",
+   "county": "",
+   "route": "Global Business Mobility: Senior or Specialist Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "INCTURE TECHNOLOGY LIMITED|LONDON|Skilled Worker",
+   "name": "INCTURE TECHNOLOGY LIMITED",
+   "town": "London",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "JAMIESON MANAGEMENT (SCOTLAND) LTD|ALNESS|Global Business Mobility: Service Supplier",
+   "name": "Jamieson Management (Scotland) Ltd",
+   "town": "Alness",
+   "county": "Ross-Shire",
+   "route": "Global Business Mobility: Service Supplier",
+   "rating": "Temporary Worker (A rating)"
+  },
+  {
+   "key": "JAMIESON MANAGEMENT (SCOTLAND) LTD|ALNESS|Skilled Worker",
+   "name": "Jamieson Management (Scotland) Ltd",
+   "town": "Alness",
+   "county": "Ross-Shire",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "JERSEY ROAD LIMITED|MILTON KEYNES|Skilled Worker",
+   "name": "Jersey Road Limited",
+   "town": "Milton Keynes",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "JOHN & LAURA RENWICK T/A J & L RENWICK|MALDON|Skilled Worker",
+   "name": "John & Laura Renwick t/a J & L Renwick",
+   "town": "Maldon",
+   "county": "Essex",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "KINLY UK LTD|SUNBURY ON THAMES|Global Business Mobility: Senior or Specialist Worker",
+   "name": "Kinly UK Ltd",
+   "town": "Sunbury on Thames",
+   "county": "Middlesex",
+   "route": "Global Business Mobility: Senior or Specialist Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "KINLY UK LTD|SUNBURY ON THAMES|Skilled Worker",
+   "name": "Kinly UK Ltd",
+   "town": "Sunbury on Thames",
+   "county": "Middlesex",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "LAFFORD CO LTD|ORPINGTON|Skilled Worker",
+   "name": "LAFFORD CO LTD",
+   "town": "Orpington",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "LECI HOLDINGS LTD|LONDON|Skilled Worker",
+   "name": "Leci Holdings Ltd",
+   "town": "London",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "LIFT ME OFF LTD|READING|Skilled Worker",
+   "name": "LIFT ME OFF LTD",
+   "town": "READING",
+   "county": "Berkshire",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "MAGUIRE EARTHWORKS LTD|OMAGH|Skilled Worker",
+   "name": "Maguire Earthworks Ltd",
+   "town": "Omagh",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "MARBLEARCH INN LLP|LONDON|Skilled Worker",
+   "name": "Marblearch Inn LLP",
+   "town": "London",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "MERIDIANIS GLOBAL LTD|ROCHDALE|Skilled Worker",
+   "name": "Meridianis Global Ltd",
+   "town": "Rochdale",
+   "county": "Lancashire",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "MILEWOOD HEALTHCARE LIMITED|DONCASTER|Skilled Worker",
+   "name": "Milewood Healthcare Limited",
+   "town": "Doncaster",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "MITTI OPERATIONS (UK) LIMITED|MANCHESTER|Global Business Mobility: Senior or Specialist Worker",
+   "name": "Mitti Operations (UK) Limited",
+   "town": "Manchester",
+   "county": "",
+   "route": "Global Business Mobility: Senior or Specialist Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "MITTI OPERATIONS (UK) LIMITED|MANCHESTER|Skilled Worker",
+   "name": "Mitti Operations (UK) Limited",
+   "town": "Manchester",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "MULLAN AUTO-SALES LIMITED|GARVAGH|Skilled Worker",
+   "name": "MULLAN AUTO-SALES LIMITED",
+   "town": "Garvagh",
+   "county": "Derry",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "NEWPARK CHILDCARE (CHISWICK) LIMITED|LONDON|Skilled Worker",
+   "name": "Newpark Childcare (Chiswick) Limited",
+   "town": "London",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "OBSERVE CARE LIMITED|SOUTHAMPTON|Skilled Worker",
+   "name": "Observe Care Limited",
+   "town": "Southampton",
+   "county": "Hampshire",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "PASSINC LTD|LONDON|Skilled Worker",
+   "name": "PASSINC LTD",
+   "town": "London",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "PENNINE MANUFACTURING LIMITED|BOLTON|Skilled Worker",
+   "name": "PENNINE MANUFACTURING LIMITED",
+   "town": "Bolton",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "PLANTS PARADISE LTD|WOKING|Skilled Worker",
+   "name": "Plants Paradise Ltd",
+   "town": "Woking",
+   "county": "Surrey",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "PURUS WIND FLEET MANAGEMENT LTD|SWANSEA|Skilled Worker",
+   "name": "Purus Wind Fleet Management Ltd",
+   "town": "Swansea",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "RB TRAVELS LTD|MANCHESTER|Skilled Worker",
+   "name": "RB TRAVELS LTD",
+   "town": "Manchester",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "SAI ACCOUNTING AND BUSINESS CONSULTANTS LIMITED|ASHFORD|Skilled Worker",
+   "name": "Sai Accounting and Business Consultants Limited",
+   "town": "Ashford",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "SCHIEDEL CHIMNEY SYSTEMS LIMITED|WASHINGTON|Skilled Worker",
+   "name": "Schiedel Chimney Systems Limited",
+   "town": "Washington",
+   "county": "Tyne & Wear",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "SCULLION BRUCE AND COMPANY|ABERDEEN|Skilled Worker",
+   "name": "Scullion Bruce and Company",
+   "town": "Aberdeen",
+   "county": "Aberdeenshire",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "SECURE TRUST BANK PUBLIC LIMITED COMPANY|SOLIHULL|Skilled Worker",
+   "name": "Secure Trust Bank Public Limited Company",
+   "town": "Solihull",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "SMART ENERGY SERVICES LTD|WARWICK|Skilled Worker",
+   "name": "Smart Energy Services Ltd",
+   "town": "Warwick",
+   "county": "Warwickshire",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "SOFTCAT PLC|MARLOW|Skilled Worker",
+   "name": "Softcat plc",
+   "town": "Marlow",
+   "county": "Buckinghamshire",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "SOLO HOME ENERGY LTD|BIRMINGHAM|Skilled Worker",
+   "name": "Solo Home Energy ltd",
+   "town": "Birmingham",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "ST FRANCIS OF ASSISI CATHOLIC ACADEMY TRUST|HERTFORDSHIRE|Skilled Worker",
+   "name": "St Francis Of Assisi Catholic Academy Trust",
+   "town": "Hertfordshire",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "STARRY HOSPITALITY LIMITED|LONDON|Skilled Worker",
+   "name": "STARRY HOSPITALITY LIMITED",
+   "town": "London",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "STATION ROAD PHARMACY LIMITED|CRAYFORD|Skilled Worker",
+   "name": "Station Road Pharmacy Limited",
+   "town": "Crayford",
+   "county": "Kent",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "STUART CANVAS LTD|WARRINGTON|Skilled Worker",
+   "name": "Stuart Canvas Ltd",
+   "town": "Warrington",
+   "county": "Cheshire",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "SUMARY LIMITED|LONDON|Global Business Mobility: Senior or Specialist Worker",
+   "name": "Sumary Limited",
+   "town": "London",
+   "county": "",
+   "route": "Global Business Mobility: Senior or Specialist Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "SUMARY LIMITED|LONDON|Skilled Worker",
+   "name": "Sumary Limited",
+   "town": "London",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "TAX ON TIME LIMITED|SLOUGH|Skilled Worker",
+   "name": "Tax On Time Limited",
+   "town": "Slough",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "THE ACORN EBS FREE SCHOOL LTD|LINCOLN|Skilled Worker",
+   "name": "The Acorn EBS Free School Ltd",
+   "town": "Lincoln",
+   "county": "Lincolnshire",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "THE CORAL PUB COMPANY ACQUISITION LIMITED|ATTLEBOROUGH|Skilled Worker",
+   "name": "The Coral Pub Company Acquisition Limited",
+   "town": "Attleborough",
+   "county": "Norfolk",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "THE HEALTHCARE MANAGEMENT TRUST|SWANSEA|Skilled Worker",
+   "name": "The Healthcare Management Trust",
+   "town": "Swansea",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "VALO ENERGY UK, LTD|LONDON|Global Business Mobility: Senior or Specialist Worker",
+   "name": "VALO ENERGY UK, LTD",
+   "town": "London",
+   "county": "",
+   "route": "Global Business Mobility: Senior or Specialist Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "VALO ENERGY UK, LTD|LONDON|Skilled Worker",
+   "name": "VALO ENERGY UK, LTD",
+   "town": "London",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "VERDIVA BIO LIMITED|LONDON|Skilled Worker",
+   "name": "Verdiva Bio Limited",
+   "town": "London",
+   "county": "Surrey",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "WMT ENERGY SOLUTIONS LIMITED|DUDLEY|Skilled Worker",
+   "name": "WMT ENERGY SOLUTIONS LIMITED",
+   "town": "Dudley",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "WOODLAND PROPERTIES MANAGEMENT LTD|LEYTON|Skilled Worker",
+   "name": "WOODLAND PROPERTIES MANAGEMENT LTD",
+   "town": "Leyton",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "WOODLANDS ARCH LTD|LONDON|Skilled Worker",
+   "name": "Woodlands Arch Ltd",
+   "town": "London",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "WPS UNITED KINGDOM LTD|CIRENCESTER|Skilled Worker",
+   "name": "WPS United Kingdom Ltd",
+   "town": "Cirencester",
+   "county": "Gloucestershire",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "ZUBWAY LTD|OLDHAM|Skilled Worker",
+   "name": "Zubway Ltd",
+   "town": "Oldham",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  }
+ ],
+ "removed": [
+  {
+   "key": "4-SITE POWER & FIBRE NETWORKS LTD|GOSPORT|Skilled Worker",
+   "name": "4-Site Power & Fibre Networks Ltd",
+   "town": "Gosport",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "5 INDUSTRIAL LIMITED|REDDITCH|Skilled Worker",
+   "name": "5 INDUSTRIAL LIMITED",
+   "town": "Redditch",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "AAYAN CONSTRUCTIONS UK LIMITED|LONDON|Skilled Worker",
+   "name": "AAYAN CONSTRUCTIONS UK LIMITED",
+   "town": "London",
+   "county": "England",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "ABIKE'S KITCHEN LIMITED|NOTTINGHAM|Skilled Worker",
+   "name": "ABIKE'S KITCHEN LIMITED",
+   "town": "Nottingham",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "ACUMA SOLUTIONS LIMITED|HARROW|Global Business Mobility: Senior or Specialist Worker",
+   "name": "Acuma Solutions Limited",
+   "town": "Harrow",
+   "county": "Middlesex",
+   "route": "Global Business Mobility: Senior or Specialist Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "ACUMA SOLUTIONS LIMITED|HARROW|Skilled Worker",
+   "name": "Acuma Solutions Limited",
+   "town": "Harrow",
+   "county": "Middlesex",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "AGNEW INVESTMENTS LTD|DORSET|Skilled Worker",
+   "name": "Agnew Investments Ltd",
+   "town": "Dorset",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "ALDBROOK LIMITED T/A JALSA GHAR|DUNMOW|Skilled Worker",
+   "name": "ALDBROOK LIMITED T/A JALSA GHAR",
+   "town": "Dunmow",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "ANKH CONCEPTS HOSPITALITY MANAGEMENT LIMITED|LONDON|Skilled Worker",
+   "name": "ANKH Concepts Hospitality Management Limited",
+   "town": "London",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "AS FAST FOODS LTD|DUNDEE|Skilled Worker",
+   "name": "AS Fast Foods Ltd",
+   "town": "Dundee",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "ATIF CONSULT LTD|LONDON|Skilled Worker",
+   "name": "ATIF CONSULT LTD",
+   "town": "LONDON",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "AVMI KINLY LTD|SUNBURY ON THAMES|Global Business Mobility: Senior or Specialist Worker",
+   "name": "AVMI Kinly Ltd",
+   "town": "Sunbury on Thames",
+   "county": "Middlesex",
+   "route": "Global Business Mobility: Senior or Specialist Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "AVMI KINLY LTD|SUNBURY ON THAMES|Skilled Worker",
+   "name": "AVMI Kinly Ltd",
+   "town": "Sunbury on Thames",
+   "county": "Middlesex",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "AYAM SECURITY LIMITED|SHEFFIELD|Skilled Worker",
+   "name": "AYAM SECURITY LIMITED",
+   "town": "Sheffield",
+   "county": "UK",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "BERWICK ASSOCIATES LIMITED|LONDON|Skilled Worker",
+   "name": "BERWICK ASSOCIATES LIMITED",
+   "town": "london",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "BEST VIEW WINDOWS LTD|MANCHESTER|Skilled Worker",
+   "name": "Best View Windows Ltd",
+   "town": "Manchester",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "BLOSSOM EDUCARE LTD|HULL|Skilled Worker",
+   "name": "Blossom Educare Ltd",
+   "town": "Hull",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "BLUESMART LTD|HERTFORDSHIRE|Skilled Worker",
+   "name": "Bluesmart Ltd",
+   "town": "Hertfordshire",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "BRILLIANT CONTRACTS BIRMINGHAM LTD|WOLVERHAMPTON|Skilled Worker",
+   "name": "Brilliant Contracts Birmingham Ltd",
+   "town": "Wolverhampton",
+   "county": "West Midlands",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "CACTUS CREW LTD|LUTON|Skilled Worker",
+   "name": "Cactus Crew Ltd",
+   "town": "Luton",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "CAFE SWEET LTD T/D AS CAFE SWEET|LONDON|Skilled Worker",
+   "name": "CAFE SWEET LTD T/D as CAFE SWEET",
+   "town": "London",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "CARLA CLEANING LIMITED|LONDON|Skilled Worker",
+   "name": "CARLA CLEANING LIMITED",
+   "town": "London",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "CC BANBURY LIMITED|BANBURY|Skilled Worker",
+   "name": "CC BANBURY LIMITED",
+   "town": "Banbury",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "CENTRAL UK GROUP LIMITED|WALES|Skilled Worker",
+   "name": "CENTRAL UK GROUP LIMITED",
+   "town": "Wales",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "CITY CONSTRUCTION NETWORK LTD|ILFORD|Skilled Worker",
+   "name": "CITY CONSTRUCTION NETWORK LTD",
+   "town": "ILFORD",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "DAVENTRY DENTAL CARE|DAVENTRY|Skilled Worker",
+   "name": "Daventry Dental Care",
+   "town": "Daventry",
+   "county": "Northamptonshire",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "DRAGON INFORMATION SYSTEMS LIMITED|STRIXTON|Skilled Worker",
+   "name": "Dragon Information Systems Limited",
+   "town": "Strixton",
+   "county": "Northamptonshire",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "DREAM CARE NORWICH LTD TA FUCHSIA HOMECARE NORWICH|TAVERHAM|Skilled Worker",
+   "name": "Dream Care Norwich Ltd TA Fuchsia Homecare Norwich",
+   "town": "Taverham",
+   "county": "Norfolk",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "ECO HOMEZ LIMITED|LONDON|Skilled Worker",
+   "name": "ECO HOMEZ LIMITED",
+   "town": "London",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "EJG BUILDERS LTD|MANSFIELD|Skilled Worker",
+   "name": "EJG BUILDERS LTD",
+   "town": "Mansfield",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "ELECTROPAGES MEDIA LIMITED|POOLE|Global Business Mobility: Senior or Specialist Worker",
+   "name": "Electropages Media Limited",
+   "town": "Poole",
+   "county": "Dorset",
+   "route": "Global Business Mobility: Senior or Specialist Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "ELECTROPAGES MEDIA LIMITED|POOLE|Skilled Worker",
+   "name": "Electropages Media Limited",
+   "town": "Poole",
+   "county": "Dorset",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "ELEGANT DEVELOPERS LIMITED|ILFORD|Skilled Worker",
+   "name": "ELEGANT DEVELOPERS LIMITED",
+   "town": "Ilford",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "ELIZABETH SCARLETT LTD|POTTERS BAR|Skilled Worker",
+   "name": "Elizabeth Scarlett Ltd",
+   "town": "Potters Bar",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "EMERGEIQ LIMITED|LONDON|Skilled Worker",
+   "name": "EMERGEIQ LIMITED",
+   "town": "London",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "EMPOWER SECURITY SERVICES LTD|BIRMINGHAM|Skilled Worker",
+   "name": "EMPOWER SECURITY SERVICES LTD",
+   "town": "Birmingham",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "ESA BUILD LTD|LONDON|Skilled Worker",
+   "name": "ESA BUILD LTD",
+   "town": "London",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "EVEREST PRODUCTION LTD|SMETHWICK|Creative Worker",
+   "name": "Everest Production LTD",
+   "town": "Smethwick",
+   "county": "",
+   "route": "Creative Worker",
+   "rating": "Temporary Worker (A rating)"
+  },
+  {
+   "key": "EVEREST PRODUCTION LTD|SMETHWICK|Skilled Worker",
+   "name": "Everest Production LTD",
+   "town": "Smethwick",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "FAST GUJ CONSTRUCTION LIMITED|BARKING|Skilled Worker",
+   "name": "FAST GUJ CONSTRUCTION LIMITED",
+   "town": "BARKING",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "FAT CAT HOSPITALITY LIMITED|COVENTRY|Skilled Worker",
+   "name": "FAT CAT HOSPITALITY LIMITED",
+   "town": "coventry",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "FOURTOLD LIMITED|LONDON|Skilled Worker",
+   "name": "Fourtold Limited",
+   "town": "London",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "FUNDINGXCHANGE LIMITED|LONDON|Skilled Worker",
+   "name": "FUNDINGXCHANGE LIMITED",
+   "town": "London",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "GARDEN360 LANDSCAPING LTD|MANCHESTER|Skilled Worker",
+   "name": "Garden360 Landscaping Ltd",
+   "town": "Manchester",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "GRAND UNION PUB CO LTD|TOWCESTER|Skilled Worker",
+   "name": "GRAND UNION PUB CO LTD",
+   "town": "TOWCESTER",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "HAPPY HEALTHY LIFE|HASTINGS|Skilled Worker",
+   "name": "HAPPY HEALTHY LIFE",
+   "town": "Hastings",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "INCTURE TECHNOLOGY LIMITED|HARROW|Global Business Mobility: Senior or Specialist Worker",
+   "name": "INCTURE TECHNOLOGY LIMITED",
+   "town": "Harrow",
+   "county": "",
+   "route": "Global Business Mobility: Senior or Specialist Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "INCTURE TECHNOLOGY LIMITED|HARROW|Skilled Worker",
+   "name": "INCTURE TECHNOLOGY LIMITED",
+   "town": "Harrow",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "INDIANSPOON WROXHAM LIMITED|NORWICH|Skilled Worker",
+   "name": "INDIANSPOON WROXHAM LIMITED",
+   "town": "Norwich",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "JAMIESON MANAGEMENT (SCOTLAND) LTD|INVERGORDON|Global Business Mobility: Service Supplier",
+   "name": "Jamieson Management (Scotland) Ltd",
+   "town": "Invergordon",
+   "county": "Ross-Shire",
+   "route": "Global Business Mobility: Service Supplier",
+   "rating": "Temporary Worker (A rating)"
+  },
+  {
+   "key": "JAMIESON MANAGEMENT (SCOTLAND) LTD|INVERGORDON|Skilled Worker",
+   "name": "Jamieson Management (Scotland) Ltd",
+   "town": "Invergordon",
+   "county": "Ross-Shire",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "JMAZRA LTD T/A JOHNNOS PIZZA|READING|Skilled Worker",
+   "name": "Jmazra Ltd T/A Johnnos Pizza",
+   "town": "Reading",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "KAYA BUILDERS LIMITED|HARROW|Skilled Worker",
+   "name": "Kaya Builders Limited",
+   "town": "Harrow",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "KONERO GROUP LIMITED|LEEDS|Skilled Worker",
+   "name": "Konero Group Limited",
+   "town": "Leeds",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "KS FAST FOODS LTD|ABERDEEN|Skilled Worker",
+   "name": "KS Fast Foods Ltd",
+   "town": "Aberdeen",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "KSI FOOD LTD|LONDON|Skilled Worker",
+   "name": "KSI FOOD LTD",
+   "town": "London",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "LDB CONSTRUCTION UK LIMITED|LONDON|Skilled Worker",
+   "name": "LDB Construction UK Limited",
+   "town": "London",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "LEOMINSTER SPICE LIMITED, T/A TASTE OF INDIA|HEREFORDSHIRE|Skilled Worker",
+   "name": "LEOMINSTER SPICE LIMITED, T/A TASTE OF INDIA",
+   "town": "Herefordshire",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "LIFT ME OFF LTD|LONDON|Skilled Worker",
+   "name": "LIFT ME OFF Ltd",
+   "town": "London",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "LIGEBOXER LIMITED|LONDON|Skilled Worker",
+   "name": "LIGEBOXER LIMITED",
+   "town": "London",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "MEMON & CO ENTERPRISE LIMITED|BRADFORD|Skilled Worker",
+   "name": "Memon & Co Enterprise Limited",
+   "town": "Bradford",
+   "county": "England",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "MILEWOOD HEALTHCARE LIMITED|SALISBURY, RINGWOOD|Skilled Worker",
+   "name": "Milewood Healthcare Limited",
+   "town": "Salisbury, Ringwood",
+   "county": "Hampshire",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "MINOR, WEIR AND WILLIS|BIRMINGHAM|Skilled Worker",
+   "name": "Minor, Weir and Willis",
+   "town": "Birmingham",
+   "county": "West Midlands",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "MOLESEY VAPE LTD|SLOUGH|Skilled Worker",
+   "name": "Molesey Vape Ltd",
+   "town": "Slough",
+   "county": "Berkshire",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "MOSELEY ASHFIELD CRICKET CLUB|BIRMINGHAM|International Sportsperson",
+   "name": "Moseley Ashfield Cricket Club",
+   "town": "Birmingham",
+   "county": "West Midlands",
+   "route": "International Sportsperson",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "MY FABULOSA LTD|CHESHIRE|Skilled Worker",
+   "name": "MY FABULOSA LTD",
+   "town": "CHESHIRE",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "OBSERVE CARE LIMITED|EASTLEIGH|Skilled Worker",
+   "name": "Observe Care Limited",
+   "town": "Eastleigh",
+   "county": "Hampshire",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "PANJAB LOGISTICS LIMITED|OXFORD|Skilled Worker",
+   "name": "Panjab Logistics Limited",
+   "town": "Oxford",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "PINK CASTLE LIMITED|BRIDGNORTH|Skilled Worker",
+   "name": "PINK CASTLE LIMITED",
+   "town": "Bridgnorth",
+   "county": "Shropshire",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "PLANTS PARADISE LTD|HOUNSLOW|Skilled Worker",
+   "name": "Plants Paradise Ltd",
+   "town": "Hounslow",
+   "county": "England",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "RAIN UK LABS LIMITED|LONDON|Skilled Worker",
+   "name": "RAIN UK LABS LIMITED",
+   "town": "London",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "RAMLA INVESTMENTS LTD TRADING AS ELA AND DHANI|BARNES|Skilled Worker",
+   "name": "Ramla Investments Ltd trading as Ela and Dhani",
+   "town": "Barnes",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "RAPS FOODS LTD T/A SUSHI MAGURO|LONDON|Skilled Worker",
+   "name": "RAPS FOODS LTD T/A Sushi Maguro",
+   "town": "London",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "RB TRAVELS LTD|ASHTON-UNDER-LYNE|Skilled Worker",
+   "name": "RB TRAVELS LTD",
+   "town": "Ashton-Under-Lyne",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "RS BODYTECH LTD|WINDSOR|Skilled Worker",
+   "name": "RS Bodytech Ltd",
+   "town": "Windsor",
+   "county": "Berkshire",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "SAFETYCULTURE (UK) LTD|MANCHESTER|Global Business Mobility: Senior or Specialist Worker",
+   "name": "SafetyCulture (UK) Ltd",
+   "town": "Manchester",
+   "county": "",
+   "route": "Global Business Mobility: Senior or Specialist Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "SAFETYCULTURE (UK) LTD|MANCHESTER|Skilled Worker",
+   "name": "SafetyCulture (UK) Ltd",
+   "town": "Manchester",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "SAI ACCOUNTING AND BUSINESS CONSULTANTS LIMITED/ T/A PTOTAX PLUS ACCOUNTANTS|ASHFORD|Skilled Worker",
+   "name": "Sai Accounting and Business Consultants Limited/ T/A PTOTAX PLUS ACCOUNTANTS",
+   "town": "Ashford",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "SANT RESTAURANT'S LTD|ASHTON UNDER LYNE|Skilled Worker",
+   "name": "SANT RESTAURANT'S LTD",
+   "town": "Ashton Under Lyne",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "SPICE TAVERN|DORKING|Skilled Worker",
+   "name": "Spice Tavern",
+   "town": "Dorking",
+   "county": "Surrey",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "ST AUSTELL BREWERY COMPANY LIMITED|ST.AUSTELL|Skilled Worker",
+   "name": "ST AUSTELL BREWERY COMPANY LIMITED",
+   "town": "St.Austell",
+   "county": "Cornwall",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "STOCKPORT VENTURES PIZZA LTD T/A PAPA JOHN'S PIZZA|MANCHESTER DENTON|Skilled Worker",
+   "name": "Stockport Ventures Pizza Ltd t/a Papa John's Pizza",
+   "town": "Manchester Denton",
+   "county": "Cheshire",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "TAX ON TIME LIMITED|HAYES|Skilled Worker",
+   "name": "Tax On Time Limited",
+   "town": "Hayes",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "TENDER TOUCH HAIR STUDIO LIMITED|MILTON KEYNES|Skilled Worker",
+   "name": "Tender Touch Hair Studio Limited",
+   "town": "Milton Keynes",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "TENLITE VENTURES LTD|OLDBURY|Skilled Worker",
+   "name": "TENLITE VENTURES LTD",
+   "town": "Oldbury",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "THE HEALTHCARE MANAGEMENT TRUST|DURHAM|Skilled Worker",
+   "name": "The Healthcare Management Trust",
+   "town": "Durham",
+   "county": "Durham",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "THE WOK RESTAURANT LTD T/A BOMBAY WOK|HOUNSLOW|Skilled Worker",
+   "name": "The Wok Restaurant Ltd t/a Bombay Wok",
+   "town": "Hounslow",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "VALO ENERGY UK, LTD|FAREHAM|Global Business Mobility: Senior or Specialist Worker",
+   "name": "VALO ENERGY UK, LTD",
+   "town": "Fareham",
+   "county": "Hampshire",
+   "route": "Global Business Mobility: Senior or Specialist Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "VALO ENERGY UK, LTD|FAREHAM|Skilled Worker",
+   "name": "VALO ENERGY UK, LTD",
+   "town": "Fareham",
+   "county": "Hampshire",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "VERDIVA BIO LIMITED|GUILDFORD|Skilled Worker",
+   "name": "Verdiva Bio Limited",
+   "town": "Guildford",
+   "county": "Surrey",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "WOODLAND PROPERTIES MANAGEMENT LTD|LONDON|Skilled Worker",
+   "name": "WOODLAND PROPERTIES MANAGEMENT LTD",
+   "town": "LONDON",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "WPS UNITED KINGDOM LTD|SWINDON|Skilled Worker",
+   "name": "WPS United Kingdom Ltd",
+   "town": "Swindon",
+   "county": "Wiltshire",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  },
+  {
+   "key": "ZUBWAY LTD|BOLTON|Skilled Worker",
+   "name": "Zubway Ltd",
+   "town": "Bolton",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)"
+  }
+ ],
+ "rating_changed": [
+  {
+   "key": "H E DIRECT LTD|LONDON, ENGLAND|Skilled Worker",
+   "name": "H E DIRECT LTD",
+   "town": "London, England,",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)",
+   "rating_before": "Worker (B rating)"
+  },
+  {
+   "key": "HOMELEIGH RESIDENTIAL CARE HOME|LONDON|Skilled Worker",
+   "name": "Homeleigh Residential Care Home",
+   "town": "London",
+   "county": "Royal Borough of Greenwich",
+   "route": "Skilled Worker",
+   "rating": "Worker (B rating)",
+   "rating_before": "Worker (A rating)"
+  },
+  {
+   "key": "THE CROWN HOTEL (WETHERAL) LIMITED|CARLISLE|Skilled Worker",
+   "name": "The Crown Hotel (Wetheral) Limited",
+   "town": "Carlisle",
+   "county": "",
+   "route": "Skilled Worker",
+   "rating": "Worker (B rating)",
+   "rating_before": "Worker (A rating)"
+  },
+  {
+   "key": "VISHOMIL LIMITED|OLDHAM|Skilled Worker",
+   "name": "Vishomil Limited",
+   "town": "Oldham",
+   "county": "Lancashire",
+   "route": "Skilled Worker",
+   "rating": "Worker (A rating)",
+   "rating_before": "Worker (B rating)"
+  },
+  {
+   "key": "YAMADA & PARTNERS EUROPE LIMITED|LONDON|Global Business Mobility: UK Expansion Worker",
+   "name": "Yamada & Partners Europe Limited",
+   "town": "London",
+   "county": "",
+   "route": "Global Business Mobility: UK Expansion Worker",
+   "rating": "Worker (A rating)",
+   "rating_before": "Worker (UK Expansion Worker: Provisional )"
+  }
+ ]
+}
