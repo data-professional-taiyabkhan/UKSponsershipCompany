@@ -10,6 +10,7 @@ import { mkdir, writeFile, readFile, readdir } from "node:fs/promises";
 import { gunzipSync } from "node:zlib";
 import { existsSync } from "node:fs";
 import path from "node:path";
+import { reconcile } from "./reconcile.mjs";
 
 const OUT = path.join(process.cwd(), "public", "data");
 const CONTENT_API =
@@ -201,24 +202,31 @@ async function buildChanges() {
   const src = await listDiffs();
   if (!src.files.length) {
     await writeFile(path.join(OUT, "changes.json"),
-      JSON.stringify({ days: [], added: [], removed: [], rating_changed: [] }));
+      JSON.stringify({ days: [], added: [], removed: [], moved: [], rating_changed: [] }));
     return;
   }
-  const added = [], removed = [], ratingChanged = [], days = [];
+  const added = [], removed = [], moved = [], ratingChanged = [], days = [];
   for (const f of src.files.slice(-60)) {
     const text = src.kind === "fs"
       ? await readFile(path.join(src.dir, f), "utf8")
       : await fetch(`${RAW}/snapshots/diffs/${f}`, { headers: { "user-agent": UA } }).then((r) => r.text());
     const d = JSON.parse(text);
-    days.push({ date: d.date, ...d.counts });
-    for (const r of d.added) added.push({ ...r, date: d.date });
-    for (const r of d.removed) removed.push({ ...r, date: d.date });
+    // A town change or a re-typed name shows up as one row removed and one
+    // added. Pair those first so they count as neither (see reconcile.mjs).
+    const rec = reconcile(d);
+    days.push({ date: d.date, added: rec.added.length, removed: rec.removed.length,
+                moved: rec.pairs.length, rating_changed: d.counts.rating_changed,
+                raw_added: d.counts.added, raw_removed: d.counts.removed });
+    for (const r of rec.added) added.push({ ...r, date: d.date });
+    for (const r of rec.removed) removed.push({ ...r, date: d.date });
+    for (const p of rec.pairs) moved.push({ ...p, date: d.date });
     for (const r of d.rating_changed) ratingChanged.push({ ...r, date: d.date });
   }
   await writeFile(path.join(OUT, "changes.json"),
-    JSON.stringify({ days, added, removed, rating_changed: ratingChanged }));
-  console.log(`changes.json — ${days.length} days, ${added.length} added, ` +
-              `${removed.length} removed, ${ratingChanged.length} rating changes`);
+    JSON.stringify({ days, added, removed, moved, rating_changed: ratingChanged }));
+  console.log(`changes.json — ${days.length} days, ${added.length} new, ` +
+              `${removed.length} removed, ${moved.length} moved/renamed, ` +
+              `${ratingChanged.length} rating changes`);
 }
 
 await mkdir(OUT, { recursive: true });

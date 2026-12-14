@@ -14,12 +14,11 @@ import urllib.request
 
 import pandas as pd
 
+from fetch_register import UA, resolve_csv_url
 from lib import canonical, replay_state
 
 
 def load_live() -> pd.DataFrame:
-    from fetch_register import UA, resolve_csv_url
-
     url, _ = resolve_csv_url()
     req = urllib.request.Request(url, headers={"User-Agent": UA})
     with urllib.request.urlopen(req, timeout=180) as r:

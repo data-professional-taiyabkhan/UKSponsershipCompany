@@ -456,6 +456,7 @@ footer strong{color:var(--ink-2)}
     <h3>Removed is not revoked</h3>
     <p>When a sponsor disappears from the register it can mean a voluntary surrender, an expiry, a merger, or simply a rename. The Home Office publishes no revocations list for the worker routes — only aggregate counts of action taken against sponsors.</p>
     <p>So departures are labelled <strong>removed from register</strong> here, and nowhere is a revocation implied. Stating otherwise about a named company would be defamatory if wrong.</p>
+    <p>Not every departure is a departure, either. The register has no company number, so when a sponsor's town changes or its name is re-typed, the daily diff sees one licence leave and another arrive. Around a quarter of all "removals" since September 2026 were exactly that. Those pairs are matched on route, name and town and shown as <strong>moved or renamed</strong>, not as removed or new.</p>
   </div>
 </section>
 
@@ -466,7 +467,7 @@ footer strong{color:var(--ink-2)}
     Register data is fetched fresh at each deploy; snapshot history lives in the
     <a href="https://github.com/data-professional-taiyabkhan/UKSponsershipCompany">project repository</a>.
     Basemap © OpenStreetMap contributors.</p>
-  <p><strong>Built by <a href="https://autostrata.ai">AutoStrata</a></strong> — a two-person AI engineering studio. Made because one of us was doing this search by hand. The geocoding that matches sponsors to their Companies House registered address comes from an earlier version of this project built with Yasjudan ul Islam.</p>
+  <p><strong>Built by Taiyab Khan at <a href="https://autostrata.ai">AutoStrata</a></strong>, with Claude Code as a coding assistant. Made because I was doing this search by hand. The geocoding that matches sponsors to their Companies House registered address comes from an earlier version of this project built with Yasjudan ul Islam.</p>
   <p>Independent analysis of public data. Not affiliated with, or endorsed by, the Home Office. Nothing here is immigration advice — check anything that matters against the official register and the Immigration Rules.</p>
 </footer>
 
@@ -1027,9 +1028,11 @@ async function loadChanges(){
     const c=await fetch('data/changes.json').then(r=>r.json());
     const sum=$('#feed-summary'), feed=$('#feed');
     if(!c.days?.length){ sum.textContent='No diffs recorded yet — history starts from the first daily snapshot.'; return }
-    const tot=c.days.reduce((a,d)=>({a:a.a+d.added,r:a.r+d.removed,c:a.c+d.rating_changed}),{a:0,r:0,c:0});
-    sum.innerHTML=`<b>${fmt(tot.a)}</b> licences added · <b>${fmt(tot.r)}</b> removed · `+
-      `<b>${fmt(tot.c)}</b> rating changes · ${c.days[0].date} to ${c.days[c.days.length-1].date}`;
+    const tot=c.days.reduce((a,d)=>({a:a.a+d.added,r:a.r+d.removed,m:a.m+(d.moved||0),c:a.c+d.rating_changed}),{a:0,r:0,m:0,c:0});
+    const down=(c.rating_changed||[]).filter(r=>/A rating/.test(r.rating_before)&&/B rating/.test(r.rating)).length;
+    sum.innerHTML=`<b>${fmt(tot.a)}</b> new licences · <b>${fmt(tot.r)}</b> removed · `+
+      `<b>${fmt(tot.m)}</b> moved or renamed · <b>${fmt(down)}</b> downgraded A&nbsp;→&nbsp;B · `+
+      `${c.days[0].date} to ${c.days[c.days.length-1].date}`;
     const rows=c.added.slice().reverse().slice(0,24);
     const frag=document.createDocumentFragment();
     rows.forEach((r,i)=>{
@@ -1044,7 +1047,8 @@ async function loadChanges(){
     });
     feed.appendChild(frag);
     $('#feed-more').textContent=
-      `Showing the ${rows.length} most recent additions of ${fmt(c.added.length)} recorded. `+
+      `Showing the ${rows.length} most recent new licences of ${fmt(c.added.length)} recorded. `+
+      `${fmt(tot.m)} sponsors that only changed town or had their name re-typed are left out of both lists. `+
       `${fmt(tot.r)} licences were removed over the same period — see the note below on why that is not a revocation.`;
   }catch(e){ $('#feed-summary').textContent='Change feed unavailable.' }
 }

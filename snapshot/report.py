@@ -47,18 +47,18 @@ def main() -> int:
               f"(need at least two snapshots to diff)")
         return 0
 
-    A = pd.DataFrame(added)
-    R = pd.DataFrame(removed)
+    added_df = pd.DataFrame(added)
+    removed_df = pd.DataFrame(removed)
 
     print(f"=== Register changes, last {args.days} days (since {since}) ===\n")
-    print(f"  licences added    {len(A):,}")
-    print(f"  licences removed  {len(R):,}  "
+    print(f"  licences added    {len(added_df):,}")
+    print(f"  licences removed  {len(removed_df):,}  "
           f"({moved_or_renamed:,} of these are moves/renames; "
           f"{net_removed:,} left — see reconcile.py)")
     print(f"  rating changes    {len(ratings):,}")
 
-    if len(A):
-        route_a = A[A["route"] == args.route]
+    if len(added_df):
+        route_a = added_df[added_df["route"] == args.route]
         print(f"\n--- new '{args.route}' licences: {len(route_a):,} ---")
         print("\ntop towns:")
         for town, n in Counter(route_a["town"].str.upper()).most_common(10):
@@ -70,8 +70,8 @@ def main() -> int:
             route_a.to_csv(args.csv, index=False)
             print(f"\nwrote {len(route_a):,} rows to {args.csv}")
 
-    if len(R):
-        print(f"\n--- removed from register: {len(R):,} ---")
+    if len(removed_df):
+        print(f"\n--- removed from register: {len(removed_df):,} ---")
         print("  NB 'removed' is not 'revoked'. It can be a surrender, an")
         print("  expiry, a merger or a rename. Never publish it as a revocation.")
 

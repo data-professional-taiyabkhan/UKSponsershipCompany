@@ -2,14 +2,14 @@
 
 Run from the repo root:  python -m pytest tests -q
 """
-import io
+import datetime as dt
 import json
 import sys
 from pathlib import Path
 
-import pandas as pd
 import pytest
 
+# pylint: disable=wrong-import-position,redefined-outer-name
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "snapshot"))
 
 import fetch_register  # noqa: E402
@@ -34,7 +34,7 @@ def test_moved_town_is_paired_not_removed():
          "added": [row("Garsington Opera Ltd", "Stokenchurch")]}
     r = reconcile(d)
     assert [p["kind"] for p in r["pairs"]] == ["moved"]
-    assert r["removed"] == [] and r["added"] == []
+    assert not r["removed"] and not r["added"]
 
 
 def test_reworded_beats_moved_when_both_exist():
@@ -57,14 +57,14 @@ def test_different_route_is_never_paired():
     d = {"removed": [row("Acme Ltd", "Leeds", route="Skilled Worker")],
          "added": [row("Acme Ltd", "Leeds", route="Scale-up")]}
     r = reconcile(d)
-    assert r["pairs"] == [] and len(r["removed"]) == 1
+    assert not r["pairs"] and len(r["removed"]) == 1
 
 
 def test_unrelated_names_stay_a_removal_and_an_addition():
     d = {"removed": [row("Shalimar Kebab Ltd", "Aberdeen")],
          "added": [row("Northern Lights Care Ltd", "Aberdeen")]}
     r = reconcile(d)
-    assert r["pairs"] == [] and len(r["removed"]) == 1 and len(r["added"]) == 1
+    assert not r["pairs"] and len(r["removed"]) == 1 and len(r["added"]) == 1
 
 
 def test_one_added_row_is_used_only_once():
@@ -118,8 +118,6 @@ def sandbox(tmp_path, monkeypatch):
 
 
 def _run(monkeypatch, payload, day):
-    import datetime as dt
-
     class FakeDate(dt.date):
         @classmethod
         def today(cls):

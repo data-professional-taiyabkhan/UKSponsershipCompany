@@ -37,7 +37,8 @@ CONTENT_API = (
     "https://www.gov.uk/api/content/government/publications/"
     "register-of-licensed-sponsors-workers"
 )
-UA = "uk-sponsor-register-snapshot/1.0 (+https://github.com/data-professional-taiyabkhan/UKSponsershipCompany)"
+UA = ("uk-sponsor-register-snapshot/1.0 "
+      "(+https://github.com/data-professional-taiyabkhan/UKSponsershipCompany)")
 
 
 def _get(url: str, timeout: int = 180) -> bytes:

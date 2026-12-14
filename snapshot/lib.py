@@ -6,8 +6,6 @@ between two days reflects real licence changes rather than whitespace churn.
 """
 from __future__ import annotations
 
-import gzip
-import io
 import json
 import re
 from dataclasses import dataclass

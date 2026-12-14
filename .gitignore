@@ -17,3 +17,7 @@ __pycache__/
 .env
 .vercel
 Claude outputs/
+
+# Scratch output from analysis/analyse_current.py
+grants26.csv
+switch26.csv

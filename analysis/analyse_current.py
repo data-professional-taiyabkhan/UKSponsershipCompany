@@ -1,20 +1,37 @@
+"""Headline numbers from the Home Office immigration statistics (YE June 2026).
+
+Reads the xlsx files in data/ and prints the tables behind the findings page.
+Usage: python analysis/analyse_current.py
+"""
+from pathlib import Path
+
 import pandas as pd
-D='/mnt/user-data/uploads/UK Sponsership/data/'
+
+DATA = Path(__file__).resolve().parent.parent / "data"
+RULE = "=" * 72
+
+
+def header_row(f, sheet, nrows=12):
+    """The sheets have notes above the table; find the row that starts with 'Year'."""
+    top = pd.read_excel(DATA / f, sheet_name=sheet, header=None, nrows=nrows)
+    return [i for i in range(nrows) if str(top.iloc[i, 0]).strip() == 'Year'][0]
+
 
 def load(f, sheet, valcol):
-    raw = pd.read_excel(D+f, sheet_name=sheet, header=None, nrows=12)
-    hdr = [i for i in range(12) if str(raw.iloc[i,0]).strip()=='Year'][0]
-    d = pd.read_excel(D+f, sheet_name=sheet, header=hdr)
+    d = pd.read_excel(DATA / f, sheet_name=sheet, header=header_row(f, sheet))
     d = d[d['Year'].notna()].copy()
     d[valcol]=pd.to_numeric(d[valcol],errors='coerce').fillna(0)
     d['Year']=d['Year'].astype(int)
     return d
 
-print("="*72); print("ENTRY CLEARANCE GRANTS — YE June 2026 release"); print("="*72)
+print(RULE)
+print("ENTRY CLEARANCE GRANTS — YE June 2026 release")
+print(RULE)
 g = load('occupation-soc2020-visas-datasets-jun-2026.xlsx','Data_Occ_D02','Grants')
 g.to_csv('grants26.csv',index=False)
 sk = g[g['Visa type subgroup'].isin(['Skilled Worker','Health and Care Worker'])]
-piv = sk.pivot_table(index='Year',columns='Visa type subgroup',values='Grants',aggfunc='sum').fillna(0)
+piv = sk.pivot_table(index='Year', columns='Visa type subgroup', values='Grants',
+                     aggfunc='sum').fillna(0)
 piv['Total']=piv.sum(axis=1)
 print(piv.astype(int).to_string())
 print("\nQuarterly (SW + H&C):")
@@ -44,26 +61,33 @@ c = pd.DataFrame({'2023':a,'YE Q2-2026':b}).fillna(0).astype(int)
 c['chg%'] = ((c['YE Q2-2026']/c['2023'].replace(0,pd.NA))-1)*100
 print(c.sort_values('2023',ascending=False).head(12).round(0).to_string())
 
-print("\n"+"="*72); print("IN-COUNTRY (extensions) — YE June 2026"); print("="*72)
+print("\n" + RULE)
+print("IN-COUNTRY (extensions) — YE June 2026")
+print(RULE)
 e = load('extensions-datasets-jun-2026.xlsx','Data_Exe_D01','Decisions')
 m = e[(e['Case outcome']=='Granted') & (e['Applicant type']=='Main Applicant')]
 for sub in ['Skilled Worker','Health and Care Worker','Graduate']:
     s = m[m['Category of leave subgroup']==sub]
-    if len(s): print(f'\n{sub} (in-country grants, main applicants):'); print(s[s['Year']>=2022].groupby('Year')['Decisions'].sum().astype(int).to_string())
+    if len(s):
+        print(f'\n{sub} (in-country grants, main applicants):')
+        recent = s[s['Year'] >= 2022]
+        print(recent.groupby('Year')['Decisions'].sum().astype(int).to_string())
 
 print("\n--- SWITCHING INTO Skilled Worker (Exe_D02) ---")
-raw = pd.read_excel(D+'extensions-datasets-jun-2026.xlsx', sheet_name='Data_Exe_D02', header=None, nrows=5)
-hdr=[i for i in range(5) if str(raw.iloc[i,0]).strip()=='Year'][0]
-s2 = pd.read_excel(D+'extensions-datasets-jun-2026.xlsx', sheet_name='Data_Exe_D02', header=hdr)
+EXT = 'extensions-datasets-jun-2026.xlsx'
+s2 = pd.read_excel(DATA / EXT, sheet_name='Data_Exe_D02',
+                   header=header_row(EXT, 'Data_Exe_D02', nrows=5))
 s2 = s2[s2['Year'].notna()].copy()
 s2.columns=[str(c).replace('\n','').strip() for c in s2.columns]
-s2['Grants']=pd.to_numeric(s2['Grants'],errors='coerce').fillna(0); s2['Year']=s2['Year'].astype(int)
+s2['Grants'] = pd.to_numeric(s2['Grants'], errors='coerce').fillna(0)
+s2['Year'] = s2['Year'].astype(int)
 s2.to_csv('switch26.csv',index=False)
-cur='Current category of leave'; prev='Previous category of leave'
-sw = s2[s2[cur].astype(str).str.contains('Skilled Worker',na=False)]
-p = sw.pivot_table(index=prev,columns='Year',values='Grants',aggfunc='sum').fillna(0).astype(int)
+CUR = 'Current category of leave'
+PREV = 'Previous category of leave'
+sw = s2[s2[CUR].astype(str).str.contains('Skilled Worker',na=False)]
+p = sw.pivot_table(index=PREV,columns='Year',values='Grants',aggfunc='sum').fillna(0).astype(int)
 p = p[[c for c in p.columns if c>=2022]]
 print(p.loc[p.sum(axis=1).sort_values(ascending=False).index].head(8).to_string())
-newin = sw[~sw[prev].isin(['Worker','Temporary worker'])]
+newin = sw[~sw[PREV].isin(['Worker','Temporary worker'])]
 print('\nNEW entrants switching INTO SW from inside UK:')
 print(newin[newin['Year']>=2022].groupby('Year')['Grants'].sum().astype(int).to_string())
