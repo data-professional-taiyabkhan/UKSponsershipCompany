@@ -13,6 +13,8 @@ So the only way to have a history is to keep one. That is what this does.
 pip install pandas
 python snapshot/fetch_register.py     # daily; safe to run repeatedly
 python snapshot/report.py --days 7    # what changed this week
+python snapshot/reconcile.py --days 30   # removals vs moves/renames, A->B downgrades
+python -m pytest tests -q                # needs: pip install pytest
 ```
 
 `fetch_register.py` resolves the current CSV through the gov.uk Content API
@@ -57,6 +59,37 @@ Label these rows **"removed from register"** and nothing stronger. Asserting a
 revocation from a diff would be defamatory if wrong.
 
 Newly added licences carry no such ambiguity and are the useful signal.
+
+### Moves and renames are not removals
+
+Because the key includes the town, a sponsor whose registered town changes, or
+whose name the Home Office re-types ("Devenish Nutrition" -> "Devenish
+Nutrition Limited"), shows up as one row removed and one row added on the same
+day. `reconcile.py` pairs those up within each diff:
+
+| label    | rule                                                        | confidence |
+|----------|-------------------------------------------------------------|------------|
+| reworded | same route and town, same name after stripping case, punctuation, legal suffixes and "trading as" | high |
+| moved    | same route and name, different town                         | high (medium for names under 8 characters) |
+| renamed  | same route and town, name similarity >= 0.88 (typo fixes)   | medium |
+
+On the 55 diffs from 4 Sep to 12 Dec 2026: 5,373 rows were "removed", and
+1,209 of them (23%) paired with an addition the same day (1,150 moved,
+43 reworded, 16 renamed). 4,164 remain as removed from register.
+
+Limits: pairing only happens inside one diff, and nothing is checked against
+Companies House, so two different companies with the same common name could
+in rare cases be paired. It also reports A -> B rating downgrades and whether
+each was later reversed.
+
+### Monthly baselines (fixed Dec 2026)
+
+A baseline used to be written only when the run happened on the 1st and the
+file had changed. In 2026 that skipped November (file unchanged on 1 Nov) and
+December (no run on 1 Dec), and the 1 Oct baseline run wrote no diff, so that
+day's changes never reached the reports. Now the first run in any month that
+has no baseline writes one, and every run that has a previous state also
+writes that day's diff.
 
 ## Licence
 

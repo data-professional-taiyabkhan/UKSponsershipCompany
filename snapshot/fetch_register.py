@@ -87,8 +87,16 @@ def main() -> int:
     sha = hashlib.sha256(raw).hexdigest()
     print(f"sha256   {sha[:16]}…  ({len(raw):,} bytes)")
 
+    # One full baseline per calendar month. This used to be "only on the 1st",
+    # which silently skipped November and December 2026: on 1 Nov the file was
+    # unchanged (early exit below) and on 1 Dec the scheduled run never fired.
+    base_date, _ = latest_baseline()
+    needs_baseline = (base_date is None or args.baseline
+                      or base_date[:7] != today[:7])
+
     prev_entry = last_manifest_entry()
-    if prev_entry and prev_entry.get("sha256") == sha and not args.force:
+    if (prev_entry and prev_entry.get("sha256") == sha
+            and not args.force and not needs_baseline):
         print(f"unchanged since {prev_entry['date']} — nothing to store")
         append_manifest({
             "date": today, "fetched_at": datetime.now(timezone.utc).isoformat(),
@@ -114,29 +122,30 @@ def main() -> int:
           f"{curr['name_key'].nunique():,} organisations · "
           f"{curr['route'].nunique()} routes")
 
-    base_date, _ = latest_baseline()
-    first_of_month = date.today().day == 1
-
-    if base_date is None or args.baseline or first_of_month:
-        path = write_baseline(curr, today)
-        result = "baseline"
-        print(f"baseline {path.relative_to(path.parents[2])}")
-        counts = {"rows": len(curr)}
-    else:
+    result, counts = "no_change", {}
+    if base_date is not None:
+        # Record the day's changes even on a baseline day. Previously a
+        # baseline run wrote no diff, so that day's added/removed rows were
+        # missing from report.py (the 1 Oct 2026 changes, for example).
         prev_date, prev = replay_state()
         diff = compute_diff(prev, curr, today, prev_date)
         counts = diff.to_json()["counts"]
         if diff.is_empty:
             print(f"no licence changes vs {prev_date} (file bytes differed only)")
-            result = "no_change"
         else:
-            path = write_diff(diff)
+            write_diff(diff)
             result = "diff"
             print(f"diff     +{counts['added']} added  "
                   f"-{counts['removed']} removed  "
                   f"~{counts['rating_changed']} rating changed  vs {prev_date}")
             for r in diff.added[:5].to_dict("records"):
                 print(f"           + {r['name']} · {r['town']} · {r['route']}")
+
+    if needs_baseline:
+        path = write_baseline(curr, today)
+        result = "baseline+diff" if result == "diff" else "baseline"
+        print(f"baseline {path.relative_to(path.parents[2])}")
+        counts = {**counts, "rows": len(curr)}
 
     append_manifest({
         "date": today, "fetched_at": datetime.now(timezone.utc).isoformat(),

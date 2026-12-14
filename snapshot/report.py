@@ -18,6 +18,7 @@ from datetime import date, timedelta
 import pandas as pd
 
 from lib import DIFF_DIR, NON_EXTERNAL_ROUTES
+from reconcile import reconcile
 
 
 def main() -> int:
@@ -29,6 +30,7 @@ def main() -> int:
 
     since = (date.today() - timedelta(days=args.days)).isoformat()
     added, removed, ratings = [], [], []
+    net_removed, moved_or_renamed = 0, 0
     for path in sorted(DIFF_DIR.glob("*.json")):
         d = json.loads(path.read_text(encoding="utf-8"))
         if d["date"] < since:
@@ -36,6 +38,9 @@ def main() -> int:
         added += d["added"]
         removed += d["removed"]
         ratings += d["rating_changed"]
+        rec = reconcile(d)
+        net_removed += len(rec["removed"])
+        moved_or_renamed += len(rec["pairs"])
 
     if not (added or removed or ratings):
         print(f"no recorded changes in the last {args.days} days "
@@ -47,7 +52,9 @@ def main() -> int:
 
     print(f"=== Register changes, last {args.days} days (since {since}) ===\n")
     print(f"  licences added    {len(A):,}")
-    print(f"  licences removed  {len(R):,}")
+    print(f"  licences removed  {len(R):,}  "
+          f"({moved_or_renamed:,} of these are moves/renames; "
+          f"{net_removed:,} left — see reconcile.py)")
     print(f"  rating changes    {len(ratings):,}")
 
     if len(A):
